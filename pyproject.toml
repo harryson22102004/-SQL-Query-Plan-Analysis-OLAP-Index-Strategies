@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sqlite-query-plan-lab"
+version = "1.0.0"
+description = "Reproducible SQLite query-plan and index-selection experiment"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Vivek Das" }]
+dependencies = []
+
+[project.scripts]
+query-plan-demo = "queryplan.demo:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
