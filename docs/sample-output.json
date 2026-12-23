@@ -1,0 +1,13 @@
+{
+  "row_count": 20000,
+  "customer_id": 1,
+  "rows_before_index": 10,
+  "rows_after_index": 10,
+  "results_match": true,
+  "plan_before_index": [
+    "SCAN sales"
+  ],
+  "plan_after_index": [
+    "SEARCH sales USING INDEX idx_sales_customer_id (customer_id=?)"
+  ]
+}
